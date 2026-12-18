@@ -58,7 +58,7 @@ pip install numpy pandas scikit-learn matplotlib ucimlrepo notebook nbconvert
 
 _The notebook automatically retrieves the dataset, preprocesses the data, trains the models, conducts the feature manipulation and ablation experiments, and generates the results._
 
-### Option 2: Google Colab
+### Option 2: Local Execution
 Clone the repository:
 ```
 git clone https://github.com/youngeonpark/phishing-website-detection.git
